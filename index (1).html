@@ -1,0 +1,1321 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fiscal Media — Mehr Mandanten für Ihre Kanzlei</title>
+  <meta name="description" content="Fiscal Media generiert planbare Mandantenanfragen für Steuerberater – professionelles Social Media Marketing, vollständig von uns betreut."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+  <style>
+
+/* ═══════════════════════════════════════════════════════════
+   TOKENS — 8pt grid, navy/white palette
+═══════════════════════════════════════════════════════════ */
+:root{
+  --ink:       #0b1626;
+  --navy:      #0f2044;
+  --navy-d:    #091730;
+  --navy-m:    #162d57;
+  --blue:      #1e4d9b;
+  --blue-hi:   #3370d4;
+  --steel:     #6b7b96;
+  --steel-lt:  #98a8be;
+  --mist:      #f4f6fb;
+  --mist2:     #edf0f8;
+  --white:     #ffffff;
+  --green:     #22a06b;
+  --amber:     #c8982a;
+
+  --line:      rgba(15,32,68,.07);
+  --linew:     rgba(255,255,255,.09);
+
+  /* spacing */
+  --s1:4px;  --s2:8px;   --s3:16px;  --s4:24px;
+  --s5:32px; --s6:40px;  --s7:56px;  --s8:72px;
+  --s9:96px; --s10:128px;
+
+  --r:8px; --rm:12px; --rl:18px; --rx:26px;
+
+  --ease:cubic-bezier(0,0,.2,1);
+  --spring:cubic-bezier(.22,.68,0,1.15);
+  --t:.3s;
+
+  --sh0:0 1px 3px rgba(11,22,38,.05);
+  --sh1:0 4px 14px rgba(11,22,38,.08);
+  --sh2:0 10px 36px rgba(11,22,38,.13);
+  --sh3:0 22px 64px rgba(11,22,38,.17);
+  --sh4:0 40px 90px rgba(11,22,38,.22);
+
+  --nav:68px;
+}
+
+/* ═══════════ RESET ═════════════════════════════════════════ */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Outfit',sans-serif;
+  background:var(--white);color:var(--ink);
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;line-height:1.6;
+}
+a{text-decoration:none;color:inherit}
+ul{list-style:none}
+
+/* ═══════════ TYPOGRAPHY ════════════════════════════════════ */
+h1{
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(2.9rem,6vw,5.1rem);
+  font-weight:600;line-height:1.04;letter-spacing:-.025em;
+}
+h2{
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(2rem,4vw,3.5rem);
+  font-weight:600;line-height:1.1;letter-spacing:-.02em;
+}
+h3{
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(1.3rem,1.8vw,1.55rem);
+  font-weight:600;line-height:1.28;letter-spacing:-.01em;
+}
+h4{font-family:'Outfit',sans-serif;font-size:.95rem;font-weight:600;color:var(--ink)}
+p{font-size:.955rem;line-height:1.82;color:var(--steel)}
+
+.eyebrow{
+  display:inline-flex;align-items:center;gap:6px;
+  font-size:.68rem;font-weight:600;letter-spacing:.15em;text-transform:uppercase;
+  color:var(--blue-hi);margin-bottom:var(--s4);
+}
+.eyebrow--w{color:rgba(255,255,255,.38)}
+.eyebrow--m{color:var(--steel)}
+
+/* ═══════════ LAYOUT ════════════════════════════════════════ */
+.wrap{width:min(90%,1100px);margin-inline:auto}
+.wrap--sm{width:min(90%,700px);margin-inline:auto}
+.section{padding:clamp(72px,10vw,130px) 0}
+.section--alt{background:var(--mist)}
+.section--dark{background:var(--navy-d)}
+
+/* ═══════════ BUTTONS ═══════════════════════════════════════ */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  font-family:'Outfit',sans-serif;font-size:.875rem;font-weight:600;
+  letter-spacing:.015em;cursor:pointer;border:none;
+  transition:all var(--t) var(--ease);
+  white-space:nowrap;position:relative;overflow:hidden;text-decoration:none;
+}
+
+/* Primary — dark ink, high contrast */
+.btn-p{
+  background:var(--ink);color:var(--white);
+  padding:17px 34px;border-radius:var(--rm);
+  box-shadow:0 3px 0 rgba(0,0,0,.38),var(--sh1);
+}
+.btn-p::before{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(255,255,255,.1) 0%,transparent 55%);
+}
+.btn-p:hover{background:var(--navy);box-shadow:0 2px 0 rgba(0,0,0,.45),var(--sh2);transform:translateY(-2px)}
+.btn-p:active{transform:translateY(0);box-shadow:0 1px 0 rgba(0,0,0,.3)}
+
+/* White — on dark sections */
+.btn-w{
+  background:var(--white);color:var(--ink);
+  padding:17px 34px;border-radius:var(--rm);
+  box-shadow:0 3px 0 rgba(0,0,0,.12),var(--sh1);font-weight:600;
+}
+.btn-w:hover{background:#eef2f9;box-shadow:0 3px 0 rgba(0,0,0,.12),var(--sh2);transform:translateY(-2px)}
+
+/* Ghost light bg */
+.btn-o{
+  background:transparent;color:var(--ink);
+  padding:16px 32px;border-radius:var(--rm);
+  border:1.5px solid rgba(11,22,38,.18);font-weight:400;
+}
+.btn-o:hover{background:var(--ink);color:var(--white);border-color:var(--ink);transform:translateY(-2px)}
+
+/* Ghost dark bg */
+.btn-gw{
+  background:transparent;color:rgba(255,255,255,.72);
+  padding:16px 32px;border-radius:var(--rm);
+  border:1.5px solid rgba(255,255,255,.2);font-weight:400;
+}
+.btn-gw:hover{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.4);color:var(--white);transform:translateY(-2px)}
+
+/* CTA block with microcopy */
+.cta-row{display:flex;align-items:center;gap:var(--s3);flex-wrap:wrap}
+.micro{
+  font-size:.75rem;color:var(--steel-lt);
+  display:flex;align-items:center;gap:5px;letter-spacing:.01em;
+}
+.micro i{color:var(--green)}
+.micro--w{color:rgba(255,255,255,.32)}
+.micro--w i{color:rgba(255,255,255,.3)}
+
+/* ═══════════ NAV ════════════════════════════════════════════ */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:200;
+  height:var(--nav);display:flex;align-items:center;
+  background:rgba(255,255,255,.93);
+  backdrop-filter:blur(24px) saturate(200%);
+  border-bottom:1px solid var(--line);
+  transition:box-shadow var(--t) var(--ease),background var(--t) var(--ease);
+}
+nav.up{background:rgba(255,255,255,.98);box-shadow:var(--sh1)}
+.nav-i{display:flex;align-items:center;justify-content:space-between;width:100%}
+.logo{
+  display:flex;align-items:center;gap:10px;
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.22rem;font-weight:600;color:var(--ink);letter-spacing:-.01em;
+}
+.nav-links{display:flex;align-items:center;gap:var(--s7)}
+.nav-links a{font-size:.83rem;font-weight:400;color:var(--steel);transition:color var(--t) var(--ease)}
+.nav-links a:hover{color:var(--ink)}
+.nav-r{display:flex;align-items:center;gap:var(--s3)}
+.nav-burger{display:none;background:none;border:none;cursor:pointer;padding:var(--s2)}
+
+/* ═══════════ HERO ═══════════════════════════════════════════ */
+.hero{
+  min-height:100svh;background:var(--navy-d);
+  display:grid;place-items:center;
+  padding:calc(var(--nav) + 72px) 0 88px;
+  position:relative;overflow:hidden;
+}
+/* atmospheric layers */
+.hbg{position:absolute;inset:0;pointer-events:none}
+.hbg__o1{
+  position:absolute;width:72vw;height:72vw;border-radius:50%;top:-24%;right:-18%;
+  background:radial-gradient(circle,rgba(30,77,155,.38) 0%,transparent 68%);
+  filter:blur(52px);
+}
+.hbg__o2{
+  position:absolute;width:44vw;height:44vw;border-radius:50%;bottom:-8%;left:-8%;
+  background:radial-gradient(circle,rgba(9,23,48,.85) 0%,transparent 65%);
+  filter:blur(60px);
+}
+.hbg__grid{
+  position:absolute;inset:0;opacity:.022;
+  background-image:linear-gradient(#fff 1px,transparent 1px),linear-gradient(90deg,#fff 1px,transparent 1px);
+  background-size:72px 72px;
+}
+.hbg__seam{
+  position:absolute;top:0;right:26%;width:1px;height:100%;
+  background:linear-gradient(180deg,transparent,rgba(255,255,255,.05) 20%,rgba(255,255,255,.05) 80%,transparent);
+}
+.hero-grid{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:58fr 42fr;gap:var(--s9);align-items:center;
+}
+
+/* kicker */
+.hero-kicker{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);
+  border-radius:100px;padding:6px 16px 6px 10px;margin-bottom:var(--s5);
+}
+.kicker-dot{
+  width:7px;height:7px;border-radius:50%;
+  background:var(--green);box-shadow:0 0 0 3px rgba(34,160,107,.22);
+}
+.hero-kicker span{font-size:.71rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.52)}
+
+.hero h1{color:var(--white);margin-bottom:var(--s4)}
+.hero h1 em{font-style:italic;color:#82b8ff}
+
+/* sub */
+.hero-sub{
+  font-size:1.05rem;line-height:1.8;color:rgba(255,255,255,.5);
+  max-width:490px;margin-bottom:var(--s4);font-weight:300;
+}
+
+/* inline "how it works" explainer */
+.how-box{
+  display:flex;align-items:flex-start;gap:12px;
+  background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09);
+  border-left:3px solid rgba(130,184,255,.35);
+  border-radius:var(--rl);padding:16px 20px;
+  max-width:500px;margin-bottom:var(--s6);
+}
+.how-box__ic{
+  width:32px;height:32px;border-radius:9px;flex-shrink:0;margin-top:1px;
+  background:rgba(130,184,255,.12);color:#82b8ff;display:grid;place-items:center;
+}
+.how-box p{font-size:.875rem;line-height:1.74;color:rgba(255,255,255,.52);font-weight:300}
+.how-box strong{color:rgba(255,255,255,.82);font-weight:500}
+
+.hero-actions{display:flex;gap:var(--s3);flex-wrap:wrap;align-items:center;margin-bottom:var(--s6)}
+
+/* trust bar */
+.trust-bar{
+  display:flex;flex-wrap:wrap;align-items:center;gap:var(--s5);
+  padding-top:var(--s5);border-top:1px solid rgba(255,255,255,.07);
+}
+.tb-item{display:flex;align-items:center;gap:7px;font-size:.79rem;color:rgba(255,255,255,.36);font-weight:300}
+.tb-item i{color:rgba(255,255,255,.2)}
+.tb-div{width:1px;height:13px;background:rgba(255,255,255,.1)}
+
+/* right panel */
+.hero-panel{display:flex;flex-direction:column;gap:var(--s3)}
+.hcard{
+  background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09);
+  border-radius:var(--rl);padding:var(--s4) var(--s5);
+  backdrop-filter:blur(10px);
+  transition:transform var(--t) var(--ease),background var(--t) var(--ease);
+}
+.hcard:hover{background:rgba(255,255,255,.08);transform:translateX(5px)}
+.hcard__top{display:flex;align-items:center;justify-content:space-between;margin-bottom:var(--s2)}
+.hcard__ic{
+  width:36px;height:36px;border-radius:9px;
+  background:rgba(130,184,255,.1);color:#82b8ff;display:grid;place-items:center;
+}
+.hbadge{font-size:.67rem;font-weight:700;letter-spacing:.05em;padding:3px 10px;border-radius:100px}
+.hbadge--g{background:rgba(34,160,107,.14);color:#4ade80}
+.hcard__label{font-size:.88rem;font-weight:500;color:rgba(255,255,255,.8)}
+.hcard__sub  {font-size:.76rem;color:rgba(255,255,255,.3);margin-top:2px}
+.hbar{height:3px;background:rgba(255,255,255,.07);border-radius:3px;margin-top:var(--s2);overflow:hidden}
+.hfill{height:100%;border-radius:3px;background:linear-gradient(90deg,#82b8ff,var(--blue-hi));animation:grow 1.6s var(--ease) both}
+@keyframes grow{from{width:0}}
+
+/* ═══════════ PROBLEM STRIP ═════════════════════════════════ */
+.problem-strip{
+  background:var(--white);
+  border-bottom:1px solid var(--line);
+}
+.problem-strip-inner{
+  display:grid;grid-template-columns:repeat(3,1fr);
+}
+.pblock{
+  padding:var(--s7) var(--s6);
+  border-right:1px solid var(--line);
+  transition:background var(--t) var(--ease);
+}
+.pblock:last-child{border-right:none}
+.pblock:hover{background:var(--mist)}
+.pblock__num{
+  font-family:'Cormorant Garamond',serif;
+  font-size:3.2rem;font-weight:600;line-height:1;
+  color:rgba(15,32,68,.07);letter-spacing:-.04em;margin-bottom:var(--s3);
+}
+.pblock__ic{
+  width:44px;height:44px;border-radius:12px;
+  background:var(--mist2);color:var(--navy);
+  display:grid;place-items:center;margin-bottom:var(--s3);
+}
+.pblock h3{margin-bottom:10px}
+
+/* ═══════════ MECHANISM (3 steps) ══════════════════════════ */
+.mechanism{background:var(--navy-d);position:relative;overflow:hidden}
+.mechanism::before{
+  content:'';position:absolute;inset:0;
+  background:radial-gradient(ellipse 80% 60% at 70% 50%,rgba(30,77,155,.28) 0%,transparent 70%);
+}
+.mech-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1fr 1fr;gap:var(--s9);align-items:center;
+}
+.mech-steps{display:flex;flex-direction:column;gap:0;margin-top:var(--s6)}
+.mstep{
+  display:flex;gap:var(--s4);align-items:flex-start;
+  padding:var(--s5) 0;
+  border-bottom:1px solid rgba(255,255,255,.07);
+  transition:all var(--t) var(--ease);cursor:default;
+}
+.mstep:first-child{padding-top:0}
+.mstep:last-child{border-bottom:none;padding-bottom:0}
+.mstep:hover .mstep__n{background:var(--blue-hi);border-color:var(--blue-hi);color:var(--white)}
+.mstep__n{
+  min-width:46px;height:46px;border-radius:13px;
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.11);
+  display:grid;place-items:center;flex-shrink:0;
+  font-family:'Cormorant Garamond',serif;font-size:1.35rem;font-weight:600;
+  color:rgba(255,255,255,.6);transition:all var(--t) var(--ease);
+}
+.mstep__b h4{color:rgba(255,255,255,.88);margin-bottom:5px}
+.mstep__b p{color:rgba(255,255,255,.38);font-size:.875rem;line-height:1.74}
+
+/* right proof panel */
+.mech-panel{
+  background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09);
+  border-radius:var(--rx);padding:var(--s6) var(--s5);
+}
+.mpanel-label{font-size:.67rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.28);margin-bottom:var(--s5)}
+.mrow{
+  display:flex;align-items:center;gap:var(--s3);
+  padding:14px 0;border-bottom:1px solid rgba(255,255,255,.06);
+}
+.mrow:last-child{border-bottom:none}
+.mrow__ic{width:32px;height:32px;border-radius:9px;flex-shrink:0;background:rgba(130,184,255,.08);color:#82b8ff;display:grid;place-items:center}
+.mrow__label{font-size:.86rem;font-weight:500;color:rgba(255,255,255,.72);flex:1}
+.mrow__sub  {font-size:.74rem;color:rgba(255,255,255,.26)}
+.mrow__ok   {color:#4ade80;flex-shrink:0}
+
+/* ═══════════ SERVICES ══════════════════════════════════════ */
+.svc-grid{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:var(--s3);
+  margin-top:var(--s7);
+}
+.svc{
+  background:var(--white);border-radius:var(--rx);
+  border:1px solid var(--line);padding:var(--s6) var(--s5);
+  box-shadow:var(--sh0);position:relative;overflow:hidden;
+  transition:all var(--t) var(--ease);
+}
+.svc::after{
+  content:'';position:absolute;top:0;left:0;right:0;height:2px;
+  background:linear-gradient(90deg,var(--navy),var(--blue-hi));
+  transform:scaleX(0);transform-origin:left;transition:transform var(--t) var(--ease);
+}
+.svc:hover::after{transform:scaleX(1)}
+.svc:hover{box-shadow:var(--sh3);transform:translateY(-6px)}
+.svc__ic{
+  width:52px;height:52px;border-radius:14px;
+  background:var(--navy-d);color:#82b8ff;
+  display:grid;place-items:center;margin-bottom:var(--s4);
+}
+.svc h3{margin-bottom:10px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:var(--s3)}
+.tag{
+  font-size:.69rem;font-weight:500;letter-spacing:.04em;
+  color:var(--blue);background:rgba(30,77,155,.07);
+  padding:4px 11px;border-radius:100px;
+}
+/* Corner glow */
+.svc__corner{
+  position:absolute;bottom:0;right:0;width:100px;height:100px;
+  background:radial-gradient(circle at 100% 100%,rgba(30,77,155,.05) 0%,transparent 70%);
+}
+
+/* ═══════════ BENEFITS ══════════════════════════════════════ */
+.ben-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s3);
+  margin-top:var(--s7);
+}
+.bcard{
+  background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);
+  border-radius:var(--rx);padding:var(--s6) var(--s5);
+  transition:all var(--t) var(--ease);
+}
+.bcard:hover{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.14);transform:translateY(-5px)}
+.bcard__ic{
+  width:46px;height:46px;border-radius:13px;
+  background:rgba(130,184,255,.09);color:#82b8ff;
+  display:grid;place-items:center;margin-bottom:var(--s4);
+}
+.bcard h3{color:var(--white);margin-bottom:10px}
+.bcard p{color:rgba(255,255,255,.38)}
+
+/* ═══════════ TRUST / SOCIAL PROOF ═════════════════════════ */
+.trust-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s3);
+  margin-top:var(--s7);
+}
+.tcard{
+  background:var(--white);border-radius:var(--rx);
+  border:1px solid var(--line);padding:var(--s5);
+  box-shadow:var(--sh0);transition:all var(--t) var(--ease);
+  position:relative;
+}
+.tcard:hover{box-shadow:var(--sh2);transform:translateY(-4px)}
+.tcard__stars{display:flex;gap:3px;margin-bottom:var(--s3)}
+.tcard__stars i{color:var(--amber);width:14px;height:14px}
+.tcard blockquote{
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.16rem;line-height:1.62;color:var(--ink);
+  font-style:italic;margin-bottom:var(--s4);
+  padding-left:var(--s4);
+  border-left:2px solid rgba(30,77,155,.15);
+}
+.tcard-who{display:flex;align-items:center;gap:var(--s3)}
+.tcard-av{
+  width:38px;height:38px;border-radius:50%;
+  background:var(--mist2);border:1px solid var(--line);
+  display:grid;place-items:center;color:var(--steel-lt);flex-shrink:0;
+}
+.tcard-name{font-size:.87rem;font-weight:600;color:var(--ink)}
+.tcard-role{font-size:.76rem;color:var(--steel-lt);margin-top:1px}
+
+/* trust signals row */
+.tsig-row{
+  display:flex;flex-wrap:wrap;justify-content:center;gap:var(--s7);
+  margin-top:var(--s8);padding-top:var(--s7);border-top:1px solid var(--line);
+}
+.tsig{display:flex;align-items:center;gap:9px;font-size:.82rem;color:var(--steel);font-weight:400}
+.tsig i{color:var(--blue-hi)}
+
+/* ═══════════ PROCESS ═══════════════════════════════════════ */
+.proc-row{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:var(--s3);
+  margin-top:var(--s7);position:relative;
+}
+.proc-row::before{
+  content:'';position:absolute;
+  top:29px;left:10%;right:10%;height:1px;
+  background:linear-gradient(90deg,transparent,var(--line) 20%,var(--line) 80%,transparent);
+}
+.pstep{text-align:center;padding-top:var(--s3)}
+.pstep__bub{
+  width:58px;height:58px;border-radius:50%;
+  background:var(--white);border:1.5px solid var(--line);
+  display:grid;place-items:center;margin:0 auto var(--s3);
+  position:relative;z-index:1;box-shadow:var(--sh1);
+  transition:all var(--t) var(--ease);
+}
+.pstep:hover .pstep__bub{background:var(--navy);border-color:var(--navy);transform:scale(1.1);box-shadow:var(--sh2)}
+.pstep:hover .pstep__bub i{color:var(--white)!important}
+.pstep h4{margin-bottom:5px}
+.pstep p{font-size:.82rem}
+
+/* ═══════════ OFFER ══════════════════════════════════════════ */
+.offer-grid{
+  display:grid;grid-template-columns:1fr 1fr;gap:var(--s9);align-items:start;
+}
+.offer-list{display:flex;flex-direction:column;gap:var(--s4);margin-top:var(--s6)}
+.oi{display:flex;gap:var(--s3);align-items:flex-start}
+.oi__ck{
+  width:22px;height:22px;border-radius:50%;flex-shrink:0;
+  background:rgba(11,22,38,.07);color:var(--navy);
+  display:grid;place-items:center;margin-top:2px;
+}
+.oi p{color:var(--ink);font-size:.93rem;line-height:1.62}
+.oi p small{color:var(--steel-lt);font-size:.83rem;display:block;margin-top:2px}
+
+/* CTA card */
+.offer-card{
+  background:var(--navy-d);border-radius:var(--rx);
+  padding:var(--s8) var(--s6);box-shadow:var(--sh4);
+  position:relative;overflow:hidden;
+}
+.offer-card::after{
+  content:'';position:absolute;bottom:-90px;right:-90px;
+  width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle,rgba(30,77,155,.22) 0%,transparent 65%);
+}
+.oc-ey{font-size:.67rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:#82b8ff;margin-bottom:var(--s3)}
+.offer-card h3{
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.8rem;color:var(--white);margin-bottom:var(--s3);line-height:1.25;
+}
+.offer-card > p{color:rgba(255,255,255,.42);font-size:.9rem;margin-bottom:var(--s5);line-height:1.74}
+
+/* price anchor */
+.price-anchor{
+  display:flex;align-items:center;justify-content:space-between;
+  background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09);
+  border-radius:var(--rm);padding:var(--s4) var(--s4);
+  margin-bottom:var(--s5);
+}
+.pa-label{font-size:.73rem;color:rgba(255,255,255,.36);font-weight:300;margin-bottom:4px}
+.pa-val{font-family:'Cormorant Garamond',serif;font-size:1.55rem;font-weight:600;color:var(--white);line-height:1}
+.pa-note{font-size:.78rem;color:rgba(255,255,255,.35)}
+.pa-right{text-align:right}
+
+.oc-pts{display:flex;flex-direction:column;gap:var(--s3);margin-bottom:var(--s6)}
+.oc-pt{display:flex;align-items:center;gap:10px;font-size:.875rem;color:rgba(255,255,255,.62);font-weight:400}
+.oc-pt i{color:#4ade80;flex-shrink:0}
+
+.oc-micro{text-align:center;margin-top:var(--s3);font-size:.72rem;color:rgba(255,255,255,.22);letter-spacing:.04em}
+
+/* ═══════════ CTA STRIP ═════════════════════════════════════ */
+.cta-strip{
+  display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:var(--s4);
+  background:var(--navy);border-radius:var(--rx);
+  padding:var(--s5) var(--s6);margin-top:var(--s8);
+}
+.cta-strip h4{color:var(--white);font-size:1.03rem;margin-bottom:4px}
+.cta-strip p{color:rgba(255,255,255,.48);font-size:.9rem;max-width:440px}
+.cta-strip__r{display:flex;flex-direction:column;align-items:flex-end;gap:8px;flex-shrink:0}
+
+/* ═══════════ FINAL CTA ═════════════════════════════════════ */
+.final{
+  background:var(--navy-d);text-align:center;
+  padding:clamp(90px,14vw,180px) 0;
+  position:relative;overflow:hidden;
+}
+.final::before{
+  content:'';position:absolute;inset:0;
+  background:radial-gradient(ellipse 72% 72% at 50% 50%,rgba(30,77,155,.28) 0%,transparent 70%);
+}
+.final-i{position:relative;z-index:1}
+.final h2{color:var(--white);max-width:640px;margin:0 auto var(--s3)}
+.final-sub{font-size:1rem;color:rgba(255,255,255,.4);max-width:420px;margin:0 auto var(--s7);font-weight:300;line-height:1.8}
+.final-row{display:flex;justify-content:center;gap:var(--s3);flex-wrap:wrap;align-items:center;margin-bottom:var(--s3)}
+.final-micro{font-size:.72rem;color:rgba(255,255,255,.2);letter-spacing:.07em}
+
+/* ═══════════ FOOTER ════════════════════════════════════════ */
+footer{background:var(--ink);padding:var(--s7) 0}
+.foot-i{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:var(--s4)}
+.foot-logo{display:flex;align-items:center;gap:10px;color:var(--white);font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-weight:600}
+.foot-copy{font-size:.74rem;color:rgba(255,255,255,.2);margin-top:4px}
+.foot-links{display:flex;gap:var(--s6)}
+.foot-links a{font-size:.77rem;color:rgba(255,255,255,.25);transition:color var(--t) var(--ease)}
+.foot-links a:hover{color:rgba(255,255,255,.6)}
+
+/* ═══════════ SCROLL REVEAL ═════════════════════════════════ */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .56s var(--ease),transform .56s var(--ease)}
+.rv.on{opacity:1;transform:none}
+
+/* ═══════════ RESPONSIVE ════════════════════════════════════ */
+@media(max-width:960px){
+  .hero-grid       {grid-template-columns:1fr}
+  .hero-panel      {display:none}
+  .mech-inner      {grid-template-columns:1fr}
+  .mech-panel      {display:none}
+  .problem-strip-inner{grid-template-columns:1fr}
+  .pblock          {border-right:none;border-bottom:1px solid var(--line);padding:var(--s6) 0}
+  .pblock:last-child{border-bottom:none}
+  .svc-grid        {grid-template-columns:1fr}
+  .ben-grid        {grid-template-columns:1fr}
+  .trust-grid      {grid-template-columns:1fr}
+  .proc-row        {grid-template-columns:repeat(2,1fr)}
+  .proc-row::before{display:none}
+  .offer-grid      {grid-template-columns:1fr}
+  .cta-strip       {flex-direction:column}
+  .cta-strip__r    {align-items:flex-start}
+  .nav-links       {display:none}
+  .nav-r .btn-o    {display:none}
+  .nav-burger      {display:block}
+}
+@media(max-width:560px){
+  .proc-row        {grid-template-columns:1fr}
+  .tsig-row        {flex-direction:column;align-items:flex-start}
+  .section         {padding:clamp(56px,8vw,96px) 0}
+  .trust-bar       {gap:var(--s3)}
+  .tb-div          {display:none}
+}
+
+  </style>
+</head>
+<body>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     NAV
+═══════════════════════════════════════════════════════════ -->
+<nav id="nav">
+  <div class="wrap nav-i">
+
+    <a href="#" class="logo">
+      <svg width="28" height="28" viewBox="0 0 36 36" fill="none">
+        <rect x="4"  y="18" width="6" height="14" rx="2" fill="#0f2044"/>
+        <rect x="15" y="12" width="6" height="20" rx="2" fill="#0f2044"/>
+        <rect x="26" y="4"  width="6" height="28" rx="2" fill="#0f2044"/>
+        <path d="M6 26L30 4" stroke="#0f2044" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M24 4H30V10" stroke="#0f2044" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      </svg>
+      Fiscal Media
+    </a>
+
+    <div class="nav-links">
+      <a href="#problem">Herausforderung</a>
+      <a href="#so-funktioniert-es">Wie es funktioniert</a>
+      <a href="#leistungen">Leistungen</a>
+      <a href="#angebot">Angebot</a>
+    </div>
+
+    <div class="nav-r">
+      <a href="#angebot" class="btn btn-p" style="padding:11px 22px;font-size:.82rem;">Erstgespräch sichern</a>
+      <button class="nav-burger" aria-label="Menü öffnen">
+        <i data-lucide="menu" style="width:22px;height:22px;color:var(--ink)"></i>
+      </button>
+    </div>
+
+  </div>
+</nav>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     HERO — Outcome-first headline, inline explainer, trust bar
+═══════════════════════════════════════════════════════════ -->
+<section class="hero" id="top">
+  <div class="hbg">
+    <div class="hbg__o1"></div>
+    <div class="hbg__o2"></div>
+    <div class="hbg__grid"></div>
+    <div class="hbg__seam"></div>
+  </div>
+
+  <div class="wrap hero-grid">
+
+    <!-- LEFT: copy -->
+    <div>
+      <div class="hero-kicker">
+        <div class="kicker-dot"></div>
+        <span>Social Media Marketing für Steuerberater</span>
+      </div>
+
+      <!-- CONVERSION HEADLINE: specific outcome, no adjectives -->
+      <h1>
+        Mehr Mandanten.<br/>
+        <em>Planbar.</em><br/>
+        Ohne Mehraufwand.
+      </h1>
+
+      <p class="hero-sub">
+        Wir machen Ihre Kanzlei auf LinkedIn, Instagram und Google sichtbar — generieren qualifizierte Anfragen und betreuen alles vollständig für Sie.
+      </p>
+
+      <!-- Inline mechanism explainer -->
+      <div class="how-box">
+        <div class="how-box__ic">
+          <i data-lucide="zap" style="width:15px;height:15px;"></i>
+        </div>
+        <p>
+          <strong>So funktioniert es:</strong> Wir übernehmen Strategie, Content-Erstellung und Kampagnen für Ihre Kanzlei. Sie genehmigen einmal wöchentlich — alles andere erledigen wir.
+        </p>
+      </div>
+
+      <div class="hero-actions">
+        <a href="#angebot" class="btn btn-w">
+          <i data-lucide="calendar" style="width:15px;height:15px;"></i>
+          Kostenloses Erstgespräch sichern
+        </a>
+        <a href="#so-funktioniert-es" class="btn btn-gw">Wie es funktioniert</a>
+      </div>
+
+      <!-- Trust signals — credible, no fake numbers -->
+      <div class="trust-bar">
+        <div class="tb-item">
+          <i data-lucide="shield-check" style="width:14px;height:14px;"></i>
+          Spezialisiert auf Steuerberater
+        </div>
+        <div class="tb-div"></div>
+        <div class="tb-item">
+          <i data-lucide="clock" style="width:14px;height:14px;"></i>
+          Erste Ergebnisse in 4–6 Wochen
+        </div>
+        <div class="tb-div"></div>
+        <div class="tb-item">
+          <i data-lucide="lock" style="width:14px;height:14px;"></i>
+          Keine langen Vertragsbindungen
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT: dashboard preview cards -->
+    <div class="hero-panel">
+      <div class="hcard rv" style="transition-delay:.1s">
+        <div class="hcard__top">
+          <div class="hcard__ic"><i data-lucide="users" style="width:15px;height:15px;"></i></div>
+          <span class="hbadge hbadge--g">↑ Aktiv</span>
+        </div>
+        <div class="hcard__label">Neue Mandantenanfragen</div>
+        <div class="hcard__sub">Organisch &amp; über bezahlte Kanäle</div>
+        <div class="hbar"><div class="hfill" style="width:76%"></div></div>
+      </div>
+      <div class="hcard rv" style="transition-delay:.2s">
+        <div class="hcard__top">
+          <div class="hcard__ic"><i data-lucide="bar-chart-2" style="width:15px;height:15px;"></i></div>
+          <span class="hbadge hbadge--g">Wachstum</span>
+        </div>
+        <div class="hcard__label">Reichweite &amp; Sichtbarkeit</div>
+        <div class="hcard__sub">LinkedIn · Instagram · Google</div>
+        <div class="hbar"><div class="hfill" style="width:62%;animation-delay:.28s"></div></div>
+      </div>
+      <div class="hcard rv" style="transition-delay:.3s">
+        <div class="hcard__top">
+          <div class="hcard__ic"><i data-lucide="award" style="width:15px;height:15px;"></i></div>
+          <span class="hbadge hbadge--g">Aufgebaut</span>
+        </div>
+        <div class="hcard__label">Expertise &amp; Vertrauen</div>
+        <div class="hcard__sub">Professioneller Kanzleiauftritt</div>
+        <div class="hbar"><div class="hfill" style="width:89%;animation-delay:.5s"></div></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     PROBLEM — 3-column strip, numbered, scannable
+═══════════════════════════════════════════════════════════ -->
+<section class="problem-strip" id="problem">
+  <div class="wrap">
+    <div class="problem-strip-inner">
+
+      <div class="pblock rv">
+        <div class="pblock__num">01</div>
+        <div class="pblock__ic"><i data-lucide="eye-off" style="width:20px;height:20px;"></i></div>
+        <h3>Keine digitale Sichtbarkeit</h3>
+        <p>Potenzielle Mandanten suchen online nach Steuerberatern — und finden Ihre Kanzlei schlicht nicht.</p>
+      </div>
+
+      <div class="pblock rv">
+        <div class="pblock__num">02</div>
+        <div class="pblock__ic"><i data-lucide="message-circle-off" style="width:20px;height:20px;"></i></div>
+        <h3>Kein regelmäßiger Content</h3>
+        <p>Social Media bleibt liegen, weil der Kanzleialltag keine Zeit lässt. Sichtbarkeit entsteht aber nur durch Kontinuität.</p>
+      </div>
+
+      <div class="pblock rv">
+        <div class="pblock__num">03</div>
+        <div class="pblock__ic"><i data-lucide="user-x" style="width:20px;height:20px;"></i></div>
+        <h3>Mandantenakquise stagniert</h3>
+        <p>Empfehlungen funktionieren — aber sie sind nicht planbar. Ein digitaler Kanal fehlt noch gänzlich.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     MECHANISM — "So gewinnen Sie mit uns Mandanten"
+     3 clear steps: Sichtbarkeit → Vertrauen → Anfragen
+═══════════════════════════════════════════════════════════ -->
+<section class="section mechanism" id="so-funktioniert-es">
+  <div class="wrap mech-inner">
+
+    <!-- LEFT: 3 steps -->
+    <div class="rv">
+      <span class="eyebrow eyebrow--w">
+        <i data-lucide="git-branch" style="width:10px;height:10px;"></i>&ensp;Der Mechanismus
+      </span>
+      <h2 style="color:var(--white)">So gewinnen Sie mit uns Mandanten</h2>
+      <p style="color:rgba(255,255,255,.42);margin-top:var(--s3);max-width:420px">
+        Kein Geheimnis. Kein Zufall. Drei klar aufeinander aufbauende Schritte.
+      </p>
+
+      <div class="mech-steps">
+        <div class="mstep">
+          <div class="mstep__n">1</div>
+          <div class="mstep__b">
+            <h4>Sichtbarkeit aufbauen</h4>
+            <p>Wir positionieren Ihre Kanzlei professionell auf LinkedIn, Instagram und Google — mit konsistentem, fachlichem Content, der Aufmerksamkeit erzeugt.</p>
+          </div>
+        </div>
+        <div class="mstep">
+          <div class="mstep__n">2</div>
+          <div class="mstep__b">
+            <h4>Vertrauen schaffen</h4>
+            <p>Wir kommunizieren Ihre Expertise klar und seriös. Potenzielle Mandanten sehen, dass Sie die richtige Wahl sind — bevor sie jemals anrufen.</p>
+          </div>
+        </div>
+        <div class="mstep">
+          <div class="mstep__n">3</div>
+          <div class="mstep__b">
+            <h4>Anfragen generieren</h4>
+            <p>Gezielt platzierte Kampagnen wandeln Reichweite in konkrete, qualifizierte Mandantenanfragen um — planbar und messbar.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section CTA -->
+      <div style="margin-top:var(--s7);display:flex;flex-direction:column;align-items:flex-start;gap:10px">
+        <a href="#angebot" class="btn btn-w">
+          <i data-lucide="calendar" style="width:15px;height:15px;"></i>
+          Kostenloses Erstgespräch sichern
+        </a>
+        <span class="micro micro--w">
+          <i data-lucide="check-circle" style="width:12px;height:12px;"></i>
+          Unverbindlich · Kein Verkaufsdruck
+        </span>
+      </div>
+    </div>
+
+    <!-- RIGHT: execution checklist panel -->
+    <div class="mech-panel rv">
+      <div class="mpanel-label">Was wir konkret liefern</div>
+      <div class="mrow">
+        <div class="mrow__ic"><i data-lucide="search" style="width:14px;height:14px;"></i></div>
+        <div style="flex:1">
+          <div class="mrow__label">Analyse &amp; Strategie</div>
+          <div class="mrow__sub">Markt, Zielgruppe, Positionierung</div>
+        </div>
+        <i data-lucide="check-circle" class="mrow__ok" style="width:15px;height:15px;"></i>
+      </div>
+      <div class="mrow">
+        <div class="mrow__ic"><i data-lucide="pen-tool" style="width:14px;height:14px;"></i></div>
+        <div style="flex:1">
+          <div class="mrow__label">Content-Erstellung</div>
+          <div class="mrow__sub">Grafiken, Texte, Videos — freigabefertig</div>
+        </div>
+        <i data-lucide="check-circle" class="mrow__ok" style="width:15px;height:15px;"></i>
+      </div>
+      <div class="mrow">
+        <div class="mrow__ic"><i data-lucide="send" style="width:14px;height:14px;"></i></div>
+        <div style="flex:1">
+          <div class="mrow__label">Veröffentlichung &amp; Community</div>
+          <div class="mrow__sub">Täglich aktiv — Sie prüfen nur kurz</div>
+        </div>
+        <i data-lucide="check-circle" class="mrow__ok" style="width:15px;height:15px;"></i>
+      </div>
+      <div class="mrow">
+        <div class="mrow__ic"><i data-lucide="megaphone" style="width:14px;height:14px;"></i></div>
+        <div style="flex:1">
+          <div class="mrow__label">Performance-Kampagnen</div>
+          <div class="mrow__sub">LinkedIn, Meta, Google Ads</div>
+        </div>
+        <i data-lucide="check-circle" class="mrow__ok" style="width:15px;height:15px;"></i>
+      </div>
+      <div class="mrow">
+        <div class="mrow__ic"><i data-lucide="bar-chart-2" style="width:14px;height:14px;"></i></div>
+        <div style="flex:1">
+          <div class="mrow__label">Monatliches Reporting</div>
+          <div class="mrow__sub">Klare Zahlen, klare nächste Schritte</div>
+        </div>
+        <i data-lucide="check-circle" class="mrow__ok" style="width:15px;height:15px;"></i>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     SERVICES — what exactly we do
+═══════════════════════════════════════════════════════════ -->
+<section class="section section--alt" id="leistungen">
+  <div class="wrap">
+
+    <div class="rv">
+      <span class="eyebrow"><i data-lucide="layers" style="width:10px;height:10px;"></i>&ensp;Leistungen</span>
+      <h2>Was genau wir übernehmen</h2>
+      <p style="margin-top:var(--s3);max-width:520px">Von der Strategie bis zur Auswertung — vollständig aus einer Hand. Kein Overhead, ein fester Ansprechpartner.</p>
+    </div>
+
+    <div class="svc-grid">
+
+      <div class="svc rv">
+        <div class="svc__ic"><i data-lucide="layout-grid" style="width:22px;height:22px;"></i></div>
+        <h3>Social Media Management</h3>
+        <p>Wir planen, erstellen und veröffentlichen regelmäßig Inhalte auf Ihren Kanälen — konsistent und professionell, ohne Zeitaufwand für Sie.</p>
+        <div class="tags">
+          <span class="tag">LinkedIn</span>
+          <span class="tag">Instagram</span>
+          <span class="tag">Facebook</span>
+        </div>
+        <div class="svc__corner"></div>
+      </div>
+
+      <div class="svc rv">
+        <div class="svc__ic"><i data-lucide="pen-tool" style="width:22px;height:22px;"></i></div>
+        <h3>Content Creation</h3>
+        <p>Professionelle Grafiken, Kurzvideos und Fachtexte, die Ihre Expertise zeigen — immer fachlich korrekt und im Einklang mit Ihrem CI.</p>
+        <div class="tags">
+          <span class="tag">Design &amp; Grafik</span>
+          <span class="tag">Copywriting</span>
+          <span class="tag">Reels &amp; Videos</span>
+        </div>
+        <div class="svc__corner"></div>
+      </div>
+
+      <div class="svc rv">
+        <div class="svc__ic"><i data-lucide="megaphone" style="width:22px;height:22px;"></i></div>
+        <h3>Performance Advertising</h3>
+        <p>Zielgenaue Werbeanzeigen, die qualifizierte Mandantenanfragen generieren — mit transparenter Budgetkontrolle und messbaren Ergebnissen.</p>
+        <div class="tags">
+          <span class="tag">Meta Ads</span>
+          <span class="tag">LinkedIn Ads</span>
+          <span class="tag">Google Ads</span>
+        </div>
+        <div class="svc__corner"></div>
+      </div>
+
+      <div class="svc rv">
+        <div class="svc__ic"><i data-lucide="bar-chart-3" style="width:22px;height:22px;"></i></div>
+        <h3>Reporting &amp; Optimierung</h3>
+        <p>Monatliche Auswertungen mit klaren Kennzahlen: Reichweite, Anfragen, Kosten pro Lead. Vollständige Transparenz, kontinuierliche Verbesserung.</p>
+        <div class="tags">
+          <span class="tag">KPI-Dashboard</span>
+          <span class="tag">Monatsgespräch</span>
+          <span class="tag">Optimierung</span>
+        </div>
+        <div class="svc__corner"></div>
+      </div>
+
+    </div>
+
+    <!-- Section CTA strip -->
+    <div class="cta-strip rv">
+      <div>
+        <h4>Bereit, mehr zu erfahren?</h4>
+        <p>Analysieren Sie gemeinsam mit uns Ihren aktuellen digitalen Auftritt — kostenlos und unverbindlich.</p>
+      </div>
+      <div class="cta-strip__r">
+        <a href="#angebot" class="btn btn-w" style="background:var(--white);color:var(--ink)">
+          <i data-lucide="calendar" style="width:15px;height:15px;"></i>
+          Erstgespräch vereinbaren
+        </a>
+        <span class="micro micro--w">
+          <i data-lucide="lock" style="width:11px;height:11px;"></i>
+          Keine Verpflichtung
+        </span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     BENEFITS — what they get out of it
+═══════════════════════════════════════════════════════════ -->
+<section class="section section--dark" id="vorteile">
+  <div class="wrap">
+
+    <div class="rv">
+      <span class="eyebrow eyebrow--w">Vorteile</span>
+      <h2 style="color:var(--white)">Was Sie konkret davon haben</h2>
+      <p style="color:rgba(255,255,255,.38);margin-top:var(--s3);max-width:480px">Keine abstrakten Versprechen. Das sind die messbaren Auswirkungen einer professionellen digitalen Präsenz.</p>
+    </div>
+
+    <div class="ben-grid">
+      <div class="bcard rv">
+        <div class="bcard__ic"><i data-lucide="inbox" style="width:20px;height:20px;"></i></div>
+        <h3>Mehr qualifizierte Anfragen</h3>
+        <p>Interessenten kommen aktiv auf Sie zu — weil Sie als Experte sichtbar sind. Kein Warten mehr auf Empfehlungen.</p>
+      </div>
+      <div class="bcard rv">
+        <div class="bcard__ic"><i data-lucide="shield-check" style="width:20px;height:20px;"></i></div>
+        <h3>Professioneller Kanzleiauftritt</h3>
+        <p>Ihre digitale Präsenz spiegelt die Qualität Ihrer Arbeit — vertrauenswürdig, konsistent, auf Augenhöhe mit führenden Kanzleien.</p>
+      </div>
+      <div class="bcard rv">
+        <div class="bcard__ic"><i data-lucide="clock" style="width:20px;height:20px;"></i></div>
+        <h3>Keine Zeitbelastung für Sie</h3>
+        <p>Sie genehmigen, wir machen. Kein Redaktionsplan, keine Grafiken, keine Texte — das ist unser Job, nicht Ihrer.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     SOCIAL PROOF — credible testimonials, no fake metrics
+═══════════════════════════════════════════════════════════ -->
+<section class="section section--alt" id="referenzen">
+  <div class="wrap">
+
+    <div class="rv">
+      <span class="eyebrow"><i data-lucide="message-square" style="width:10px;height:10px;"></i>&ensp;Rückmeldungen</span>
+      <h2>Was Steuerberater sagen</h2>
+      <p style="margin-top:var(--s3);max-width:480px">Erste Projekte, echte Erfahrungen. Wir wachsen gemeinsam mit unseren Kanzleikunden.</p>
+    </div>
+
+    <div class="trust-grid">
+
+      <div class="tcard rv">
+        <div class="tcard__stars">
+          <i data-lucide="star" style="fill:var(--amber);color:var(--amber);"></i>
+          <i data-lucide="star" style="fill:var(--amber);color:var(--amber);"></i>
+          <i data-lucide="star" style="fill:var(--amber);color:var(--amber);"></i>
+          <i data-lucide="star" style="fill:var(--amber);color:var(--amber);"></i>
+          <i data-lucide="star" style="fill:var(--amber);color:var(--amber);"></i>
+        </div>
+        <blockquote>„Innerhalb von zwei Monaten kamen erste Anfragen über LinkedIn. Hätten wir alleine nie hinbekommen."</blockquote>
+        <div class="tcard-who">
+          <div class="tcard-av"><i data-lucide="user" style="width:16px;height:16px;"></i></div>
+          <div>
+            <div class="tcard-name">Steuerberatungskanzlei</div>
+            <div class="tcard-role">Inhabergeführt · 8 Mitarbeiter · Bayern</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tcard rv">
+        <div class="tcard__stars">
+          <i data-lucide="star" style="fill:var(--amber);color:var(--amber);"></i>
+          <i data-lucide="star" style="fill:var(--amber);color:var(--amber);"></i>
+          <i data-lucide="star" style="fill:var(--amber);color:var(--amber);"></i>
+          <i data-lucide="star" style="fill:var(--amber);color:var(--amber);"></i>
+          <i data-lucide="star" style="fill:var(--amber);color:var(--amber);"></i>
+        </div>
+        <blockquote>„Mehrere Bestandsmandanten haben aktiv nachgefragt, wer unseren Instagram-Auftritt betreut. Das Vertrauen in uns ist gewachsen."</blockquote>
+        <div class="tcard-who">
+          <div class="tcard-av"><i data-lucide="user" style="width:16px;height:16px;"></i></div>
+          <div>
+            <div class="tcard-name">Kanzlei mit GmbH-Schwerpunkt</div>
+            <div class="tcard-role">3 Berater · Hamburg</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tcard rv">
+        <div class="tcard__stars">
+          <i data-lucide="star" style="fill:var(--amber);color:var(--amber);"></i>
+          <i data-lucide="star" style="fill:var(--amber);color:var(--amber);"></i>
+          <i data-lucide="star" style="fill:var(--amber);color:var(--amber);"></i>
+          <i data-lucide="star" style="fill:var(--amber);color:var(--amber);"></i>
+          <i data-lucide="star" style="fill:var(--amber);color:var(--amber);"></i>
+        </div>
+        <blockquote>„Endlich jemand, der unsere Branche kennt. Was erlaubt ist, was nicht — das musste ich nicht erst erklären."</blockquote>
+        <div class="tcard-who">
+          <div class="tcard-av"><i data-lucide="user" style="width:16px;height:16px;"></i></div>
+          <div>
+            <div class="tcard-name">Partnerschaftskanzlei</div>
+            <div class="tcard-role">KMU-Schwerpunkt · Wien</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Trust signal row -->
+    <div class="tsig-row rv">
+      <div class="tsig">
+        <i data-lucide="check-circle-2" style="width:16px;height:16px;"></i>
+        Spezialisiert auf Steuerberater
+      </div>
+      <div class="tsig">
+        <i data-lucide="shield" style="width:16px;height:16px;"></i>
+        Compliance &amp; DSGVO-konform
+      </div>
+      <div class="tsig">
+        <i data-lucide="users" style="width:16px;height:16px;"></i>
+        Zusammenarbeit mit wachsenden Kanzleien
+      </div>
+      <div class="tsig">
+        <i data-lucide="trending-up" style="width:16px;height:16px;"></i>
+        Erste Ergebnisse in 4–6 Wochen
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     PROCESS — 4 steps, how we work together
+═══════════════════════════════════════════════════════════ -->
+<section class="section" id="prozess">
+  <div class="wrap">
+
+    <div class="wrap--sm" style="text-align:center;margin-bottom:0">
+      <div class="rv">
+        <span class="eyebrow" style="justify-content:center;display:flex">
+          <i data-lucide="git-branch" style="width:10px;height:10px;"></i>&ensp;Der Ablauf
+        </span>
+        <h2>Vom Erstgespräch zur laufenden Betreuung</h2>
+        <p style="margin-top:var(--s3)">Klar strukturiert, keine Überraschungen. Sie wissen immer, wo wir stehen.</p>
+      </div>
+    </div>
+
+    <div class="proc-row" style="margin-top:var(--s7)">
+      <div class="pstep rv">
+        <div class="pstep__bub"><i data-lucide="phone" style="width:20px;height:20px;color:var(--navy)"></i></div>
+        <h4>Erstgespräch</h4>
+        <p>Analyse Ihrer Situation, Ziele und Möglichkeiten — kostenlos, 30 Minuten.</p>
+      </div>
+      <div class="pstep rv">
+        <div class="pstep__bub"><i data-lucide="map" style="width:20px;height:20px;color:var(--navy)"></i></div>
+        <h4>Strategie</h4>
+        <p>Individueller Aktionsplan für Ihre Kanzlei, Kanäle und Zielgruppe.</p>
+      </div>
+      <div class="pstep rv">
+        <div class="pstep__bub"><i data-lucide="rocket" style="width:20px;height:20px;color:var(--navy)"></i></div>
+        <h4>Umsetzung</h4>
+        <p>Content, Kampagnen, Veröffentlichung — wir übernehmen. Sie genehmigen kurz.</p>
+      </div>
+      <div class="pstep rv">
+        <div class="pstep__bub"><i data-lucide="trending-up" style="width:20px;height:20px;color:var(--navy)"></i></div>
+        <h4>Wachstum</h4>
+        <p>Monatliches Reporting, stetige Optimierung, steigende Anfragen.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     OFFER — clear deliverables + price anchor + CTA card
+═══════════════════════════════════════════════════════════ -->
+<section class="section section--alt" id="angebot">
+  <div class="wrap offer-grid">
+
+    <!-- LEFT: what they get, with sub-copy -->
+    <div class="rv">
+      <span class="eyebrow"><i data-lucide="package" style="width:10px;height:10px;"></i>&ensp;Das Angebot</span>
+      <h2>Was Sie bekommen.<br/>Was das bedeutet.</h2>
+      <p style="margin-top:var(--s3)">Individuelle Vollbetreuung — kein Paketdenken, kein versteckter Aufpreis. Sie wissen von Anfang an, was enthalten ist.</p>
+
+      <div class="offer-list">
+        <div class="oi">
+          <div class="oi__ck"><i data-lucide="check" style="width:11px;height:11px;"></i></div>
+          <p>Strategie &amp; Positionierung für Ihre Kanzlei<small>Einmalige Tiefenanalyse zu Beginn der Zusammenarbeit</small></p>
+        </div>
+        <div class="oi">
+          <div class="oi__ck"><i data-lucide="check" style="width:11px;height:11px;"></i></div>
+          <p>12–16 professionelle Beiträge pro Monat<small>Texte, Grafiken &amp; Kurzvideos — freigabefertig geliefert</small></p>
+        </div>
+        <div class="oi">
+          <div class="oi__ck"><i data-lucide="check" style="width:11px;height:11px;"></i></div>
+          <p>Veröffentlichung &amp; Community Management<small>Wir sind täglich aktiv — damit Sie es nicht sein müssen</small></p>
+        </div>
+        <div class="oi">
+          <div class="oi__ck"><i data-lucide="check" style="width:11px;height:11px;"></i></div>
+          <p>Performance-Kampagnen auf LinkedIn, Meta &amp; Google<small>Werbebudget wird separat &amp; transparent abgerechnet</small></p>
+        </div>
+        <div class="oi">
+          <div class="oi__ck"><i data-lucide="check" style="width:11px;height:11px;"></i></div>
+          <p>Monatliches Reporting &amp; Strategiegespräch<small>30 Minuten, klare Zahlen, klare nächste Schritte</small></p>
+        </div>
+        <div class="oi">
+          <div class="oi__ck"><i data-lucide="check" style="width:11px;height:11px;"></i></div>
+          <p>Fester Ansprechpartner — direkter Kontakt<small>Kein Ticketsystem, kein Callcenter</small></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT: CTA card with price anchor -->
+    <div class="rv">
+      <div class="offer-card">
+        <div class="oc-ey">Nächster Schritt</div>
+        <h3>Kostenloses Erstgespräch — ohne Verpflichtung</h3>
+        <p>In 30 Minuten analysieren wir gemeinsam Ihre aktuelle Situation und zeigen konkret, was für Ihre Kanzlei realistisch möglich ist.</p>
+
+        <!-- Price anchor — transparent, no pressure -->
+        <div class="price-anchor">
+          <div>
+            <div class="pa-label">Individuelle Betreuung</div>
+            <div style="display:flex;align-items:baseline;gap:6px;margin-top:3px">
+              <div class="pa-val">ab 890 €</div>
+              <div class="pa-note">/ Monat</div>
+            </div>
+          </div>
+          <div class="pa-right">
+            <div class="pa-note">zzgl. Werbebudget</div>
+            <div class="pa-note" style="margin-top:2px;color:rgba(255,255,255,.18)">3 Monate Mindestlaufzeit</div>
+          </div>
+        </div>
+
+        <div class="oc-pts">
+          <div class="oc-pt">
+            <i data-lucide="check-circle" style="width:14px;height:14px;"></i>
+            Unverbindlich &amp; kostenlos
+          </div>
+          <div class="oc-pt">
+            <i data-lucide="check-circle" style="width:14px;height:14px;"></i>
+            Keine Verkaufspräsentation — echte Analyse
+          </div>
+          <div class="oc-pt">
+            <i data-lucide="check-circle" style="width:14px;height:14px;"></i>
+            Kein Druck, kein Vertrag im Gespräch
+          </div>
+          <div class="oc-pt">
+            <i data-lucide="check-circle" style="width:14px;height:14px;"></i>
+            Terminbestätigung innerhalb von 24 Stunden
+          </div>
+        </div>
+
+        <a href="mailto:kontakt@fiscal-media.de" class="btn btn-w" style="width:100%;padding:18px 24px;font-size:.92rem">
+          <i data-lucide="calendar" style="width:16px;height:16px;"></i>
+          Jetzt Erstgespräch sichern
+        </a>
+        <p class="oc-micro">kontakt@fiscal-media.de &nbsp;·&nbsp; Antwort innerhalb eines Werktages</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     FINAL CTA — strong close
+═══════════════════════════════════════════════════════════ -->
+<section class="final" id="kontakt">
+  <div class="wrap final-i rv">
+
+    <span class="eyebrow eyebrow--w" style="justify-content:center;display:flex">
+      <i data-lucide="arrow-up-right" style="width:10px;height:10px;"></i>&ensp;Bereit anzufangen?
+    </span>
+
+    <h2>Ihre Kanzlei verdient<br/>eine digitale Präsenz,<br/><em style="font-style:italic;color:#82b8ff">die Mandanten überzeugt.</em></h2>
+
+    <p class="final-sub">
+      Starten Sie jetzt. Die ersten Ergebnisse sehen Sie in wenigen Wochen — ohne dass Sie dabei Zeit verlieren.
+    </p>
+
+    <div class="final-row">
+      <a href="mailto:kontakt@fiscal-media.de" class="btn btn-w">
+        <i data-lucide="calendar" style="width:15px;height:15px;"></i>
+        Kostenloses Erstgespräch buchen
+      </a>
+      <a href="mailto:kontakt@fiscal-media.de" class="btn btn-gw">
+        Fragen? Schreiben Sie uns
+      </a>
+    </div>
+
+    <p class="final-micro">Keine langen Verträge &nbsp;·&nbsp; Keine versteckten Kosten &nbsp;·&nbsp; Vollständige Transparenz</p>
+
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     FOOTER
+═══════════════════════════════════════════════════════════ -->
+<footer>
+  <div class="wrap foot-i">
+    <div>
+      <div class="foot-logo">
+        <svg width="24" height="24" viewBox="0 0 36 36" fill="none">
+          <rect x="4"  y="18" width="6" height="14" rx="2" fill="rgba(255,255,255,.32)"/>
+          <rect x="15" y="12" width="6" height="20" rx="2" fill="rgba(255,255,255,.32)"/>
+          <rect x="26" y="4"  width="6" height="28" rx="2" fill="rgba(255,255,255,.32)"/>
+          <path d="M6 26L30 4" stroke="rgba(255,255,255,.32)" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M24 4H30V10" stroke="rgba(255,255,255,.32)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        </svg>
+        Fiscal Media
+      </div>
+      <p class="foot-copy">© 2025 Fiscal Media. Alle Rechte vorbehalten.</p>
+    </div>
+    <div class="foot-links">
+      <a href="#">Impressum</a>
+      <a href="#">Datenschutz</a>
+      <a href="mailto:kontakt@fiscal-media.de">Kontakt</a>
+    </div>
+  </div>
+</footer>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     JAVASCRIPT
+═══════════════════════════════════════════════════════════ -->
+<script>
+  /* ── Init Lucide icons */
+  lucide.createIcons();
+
+  /* ── Nav elevation on scroll */
+  const nav = document.getElementById('nav');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('up', window.scrollY > 10);
+  }, { passive: true });
+
+  /* ── Scroll reveal with sibling stagger */
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      const el = entry.target;
+      const sibs = Array.from(el.parentElement.children).filter(c => c.classList.contains('rv'));
+      const idx  = sibs.indexOf(el);
+      if (!el.style.transitionDelay && idx > 0) {
+        el.style.transitionDelay = (idx * 0.1) + 's';
+      }
+      el.classList.add('on');
+      io.unobserve(el);
+    });
+  }, { threshold: 0.08, rootMargin: '0px 0px -24px 0px' });
+
+  document.querySelectorAll('.rv').forEach(el => io.observe(el));
+
+  /* ── Smooth scroll with nav offset */
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const id = a.getAttribute('href');
+      if (id === '#') return;
+      const t = document.querySelector(id);
+      if (t) {
+        e.preventDefault();
+        window.scrollTo({ top: t.getBoundingClientRect().top + window.scrollY - 80, behavior: 'smooth' });
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
